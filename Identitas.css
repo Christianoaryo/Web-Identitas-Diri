@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    background: linear-gradient(
+        to right,
+        #ffffff 50%,
+        #d4cece 50%
+    );
+}
+
+#title {
+    position: absolute;
+    left: 2%;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.intro {
+    backdrop-filter: blur(8px);
+    position: absolute;
+    left: 2%;
+    top: 57%;
+
+    max-width: 420px;
+    padding: 16px 20px;
+
+    background: rgba(255, 255, 255, 0.7); 
+    border-radius: 12px;
+
+    font-size: 14px;
+    line-height: 1.6;
+    color: #111;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    z-index: 3;
+}
+
+.hero-image {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 940px;
+    height: 800px;
+    background-image: url("mid-removebg-preview.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.profile {
+    min-height: 100vh;
+    background-image: url("porsche.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+}
+
+.profile-content {
+    max-width: 600px;
+    padding: 32px 40px;
+
+    background: rgba(255, 255, 255, 0.6); 
+    border-radius: 16px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+
+    backdrop-filter: blur(10px);
+
+    margin-top: 60px;
+    margin-bottom: 60px;
+    margin-left: 80px;
+}
+
+
+.profile-content h2 {
+    margin-bottom: 24px;
+    font-size: 28px;
+    text-align: center;
+}
+
+.identitas {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.identitas li {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.15);
+}
